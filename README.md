@@ -1,6 +1,6 @@
 # Coupling Constant Prediction Using Machine Learning
 
-This repository contains code and data for predicting **NMR coupling constants** using machine learning models. The project explores different regression and classification techniques to evaluate their performance in capturing the relationship between molecular geometry and coupling constants.  
+This repository contains code and data for predicting **coupling constants** using machine learning models. The project explores different regression and classification techniques to evaluate their performance in capturing the relationship between molecular geometry and coupling constants.  
 
 ## Models Implemented
 - **Logistic Regression**  
